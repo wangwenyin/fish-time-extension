@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摸鱼设置</title>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        .time-setting {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        select {
+            padding: 5px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+        .website-list {
+            margin-top: 10px;
+        }
+        .website-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .website-item input {
+            flex: 1;
+            padding: 5px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+        .website-item button {
+            background: #ff4757;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .website-item button:hover {
+            background: #ff3742;
+        }
+        #add-website {
+            background: #2ed573;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        #add-website:hover {
+            background: #26de81;
+        }
+        #save-btn {
+            background: #3742fa;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        #save-btn:hover {
+            background: #3742f9;
+        }
+        #status {
+            margin-top: 10px;
+            color: #2ed573;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h3>下班时间设置</h3>
+        <div class="time-setting">
+            <select id="hour">
+                <!-- 小时选项将通过JS动态生成 -->
+            </select>
+            <span>:</span>
+            <select id="minute">
+                <!-- 分钟选项将通过JS动态生成 -->
+            </select>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>老板键设置</h3>
+        <p>添加需要监控的网站（域名或关键词）：</p>
+        <div class="website-list" id="website-list">
+            <!-- 网站列表将通过JS动态生成 -->
+        </div>
+        <button id="add-website">添加网站</button>
+    </div>
+
+    <button id="save-btn">保存设置</button>
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
